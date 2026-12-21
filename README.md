@@ -7,6 +7,12 @@ AI Product Manager in Mumbai. I build enterprise multi agent platforms for globa
 - Knowledge graphs that give agents context (brand, country, user, engagement)
 - Agent evaluation: golden sets, calibration and human in the loop review
 
+## Engineering Atlas
+
+[Explore my interactive architecture maps](https://divyeshsonawane18-commits.github.io/divyesh-sonawane-work/portfolio/architecture/) — follow request flows, inspect components and jump to the reviewed GitHub source for BriefAgent, Jatra and AgentEvalLab.
+
+[Full AI product portfolio](https://divyeshsonawane18-commits.github.io/divyesh-sonawane-work/portfolio/)
+
 ## Projects
 | Project | What it shows |
 | --- | --- |
