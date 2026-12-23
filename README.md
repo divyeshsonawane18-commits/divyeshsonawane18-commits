@@ -16,7 +16,7 @@ AI Product Manager in Mumbai. I build enterprise multi agent platforms for globa
 ## Projects
 | Project | What it shows |
 | --- | --- |
-| [RailScope](https://github.com/divyeshsonawane18-commits/divyesh-sonawane-work/tree/main/projects/RailScope) | [Public beta](https://railscope-western-railway.honedgame128.chatgpt.site) · Live railway radar, 48 discovery hubs, quota-aware APIs and durable caching (partial coverage) |
+| [RailScope](https://github.com/divyeshsonawane18-commits/RailScope) | [Public beta](https://railscope-western-railway.honedgame128.chatgpt.site) · Live railway radar, 48 discovery hubs, quota-aware APIs and durable caching (partial coverage) |
 | [AgentEvalLab](https://github.com/divyeshsonawane18-commits/AgentEvalLab) | Evaluating agents: F1, hallucination rate, calibration, LLM as judge, human review |
 | [BriefAgent](https://github.com/divyeshsonawane18-commits/BriefAgent) | Email thread to validated brief, with confidence based routing |
 | [Jatra](https://github.com/divyeshsonawane18-commits/Jatra) | A planner agent orchestrating four specialist agents |
